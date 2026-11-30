@@ -1,0 +1,22 @@
+==================================================
+STUDENT REPORT CARD
+==================================================
+Roll number : S104
+Name        : Vikram Shinde
+Department  : Data Science
+Email       : vikram.s@example.edu
+--------------------------------------------------
+No.  Subject                          Marks
+1    DBMS                                52
+2    Mathematics                         38
+3    Python                              45
+4    Statistics                          41
+--------------------------------------------------
+Total marks : 176 out of 400
+Average     : 44.00
+Highest     : DBMS (52)
+Lowest      : Mathematics (38)
+Grade       : D
+Result      : Fail
+Attendance  : 50.0% (5 of 10 days) - Low
+==================================================

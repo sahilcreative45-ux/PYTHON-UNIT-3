@@ -1,0 +1,22 @@
+==================================================
+STUDENT REPORT CARD
+==================================================
+Roll number : S103
+Name        : Sneha Kulkarni
+Department  : Data Science
+Email       : sneha.k@example.edu
+--------------------------------------------------
+No.  Subject                          Marks
+1    DBMS                                89
+2    Mathematics                         92
+3    Python                              95
+4    Statistics                          97
+--------------------------------------------------
+Total marks : 373 out of 400
+Average     : 93.25
+Highest     : Statistics (97)
+Lowest      : DBMS (89)
+Grade       : O
+Result      : Pass
+Attendance  : 100.0% (10 of 10 days) - Satisfactory
+==================================================
